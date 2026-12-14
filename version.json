@@ -1,6 +1,6 @@
 {
- "versionCode": 36,
- "versionName": "1.36",
- "apk": "apk/NissanKeyless-v1.36.apk",
- "notes": "قفل كامل: لما تقفل من الابلكيشن، أي فتح من الريموت أو الدخول الذكي بيتقفل تاني على طول"
+ "versionCode": 38,
+ "versionName": "1.38",
+ "apk": "apk/NissanKeyless-v1.38.apk",
+ "notes": "القفل الكامل بقى مقفول من الأول، عشان زراير الريموت تفتح وتقفل عادي"
 }
