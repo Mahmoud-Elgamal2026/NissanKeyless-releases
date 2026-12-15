@@ -1,6 +1,6 @@
 {
- "versionCode": 38,
- "versionName": "1.38",
- "apk": "apk/NissanKeyless-v1.38.apk",
- "notes": "القفل الكامل بقى مقفول من الأول، عشان زراير الريموت تفتح وتقفل عادي"
+ "versionCode": 39,
+ "versionName": "1.39",
+ "apk": "apk/NissanKeyless-v1.39.apk",
+ "notes": "شاشة تجربة أوامر البصمة في التجارب: أمر واحد كل مرة مع رجوع 00 وزرار رجّع كل اللي جربته"
 }
